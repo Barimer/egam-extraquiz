@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>퍼즐룸 · 두뇌 퀴즈</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./quiz.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="#" aria-label="퍼즐룸 홈"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>퍼즐룸</a>
+    <a class="collection-link" href="#">퀴즈 목록</a>
+  </div></header>
+  <main class="wrap">
+    <section id="collection" aria-labelledby="home-title">
+      <div class="banner">
+        <div class="intro"><h1 id="home-title" tabindex="-1">오늘의 두뇌 퀴즈</h1><p>도전할 문제를 골라보세요.</p></div>
+        <div class="mosaic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="section-head"><h2>퀴즈 선택</h2><span>총 3문제</span></div>
+      <div class="cards">
+        <a class="card mint" href="#quiz-1">
+          <div class="art" aria-hidden="true"><div class="keypad mini-keys"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></div></div>
+          <div class="card-text"><span>퀴즈 1</span><h3>키패드 속 동물</h3></div>
+        </a>
+        <a class="card peach" href="#quiz-2">
+          <div class="art" aria-hidden="true"><div class="letters"><b>d</b><b>e</b><b>t</b><b>p</b></div></div>
+          <div class="card-text"><span>퀴즈 2</span><h3>나는 무엇일까요?</h3></div>
+        </a>
+        <a class="card lilac" href="#quiz-3">
+          <div class="art" aria-hidden="true"><div class="mini-grid"><b>↑</b><b></b><b>2</b><b>↓</b><b>5</b><b></b><b>←</b><b></b></div></div>
+          <div class="card-text"><span>퀴즈 3</span><h3>화살표 격자</h3></div>
+        </a>
+      </div>
+    </section>
+    <section id="detail" hidden aria-labelledby="question-title">
+      <a href="#" class="back">퀴즈 목록으로</a>
+      <article class="sheet">
+        <div class="sheet-heading"><span id="quiz-label"></span><h1 id="question-title" tabindex="-1"></h1></div>
+        <div id="content-1" class="content" hidden>
+          <p>인성이가 키패드를 활용해 자신이 좋아하는 동물을 나타냈다.</p>
+          <p class="question">인성이가 좋아하는 동물은 무엇인가?</p>
+          <div class="sequence" aria-label="키패드 단서"><span>(5,6)</span> <span>(2,8)</span> <span>(4,6)</span> <span>(5,6)</span> <span>(2,6,8)</span></div>
+        </div>
+        <div id="content-2" class="content clues" hidden>
+          <p>나는 <strong>d</strong>랑 만나면 긁는다.</p>
+          <p>나는 <strong>e</strong>랑 만나면 걱정한다.</p>
+          <p>나는 <strong>t</strong>랑 만나면 밀고 당긴다.</p>
+          <p>나는 <strong>p</strong>랑 만나면 수영한다.</p>
+        </div>
+        <div id="content-3" class="content" hidden>
+          <div id="puzzle-grid" role="table" aria-label="화살표, 숫자, 영문자 격자" aria-colcount="6"></div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
